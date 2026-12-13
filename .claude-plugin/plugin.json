@@ -1,0 +1,4 @@
+{
+  "name": "skills-sovra-opencode",
+  "description": "Let OpenCode, an open coding helper that works with many AI services, do the coding in your Sovra projects. Sovra installs it, helps you connect an AI service and checks it works; you choose it under More in any Code project. Every change is shown, asks first the way Sovra's own helper does, and can be undone."
+}
